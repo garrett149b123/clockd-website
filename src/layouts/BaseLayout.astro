@@ -99,9 +99,14 @@ const jsonLdPayload = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
     <meta name="google-site-verification" content="UStUZVb9vMAgtwcrdEtoTOvdvh7OL5LSqpqU-eGG_P8" />
     <meta name="theme-color" content="#070b12" />
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
     <link rel="icon" href="/assets/favicon.png" type="image/png" />
     <link rel="icon" href="/assets/logo-mark.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
