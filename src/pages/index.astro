@@ -27,8 +27,12 @@ const faqs = [
     a: 'Photograph the item and include the shelf price when you can. WorthIt names it, shows a typical range, and compares Amazon, Walmart, and Target. Results are estimates, not live register prices.',
   },
   {
-    q: 'What are Save, Flip, lists, and receipts?',
-    a: 'Save is the shelf check. Flip opens resale comps on the same photo. A grocery list compares nearby stores for one trip. A receipt snap logs the store, items, and total after checkout.',
+    q: 'What are Save, Flip, receipts, and Points?',
+    a: 'Save is the shelf check. Flip opens resale comps on the same photo. A receipt snap logs the store, items, and total after checkout. Points come from a qualifying grocery receipt, and free accounts can also earn from rewarded videos. Redeem for extra analyses or a gift card when stock is available.',
+  },
+  {
+    q: 'How do WorthIt Points and gift cards work?',
+    a: 'Sign in, scan a grocery receipt from the last 24 hours, and save the trip. One receipt earn per day, up to 60 points. Free accounts can watch up to 5 rewarded videos a day. Redeem 80 points for 3 extra analyses or 120 for 5. A $10 gift card costs 10,000 points on Free, or 4,000 points after 60 days of Pro. One gift card per account. Cards are emailed after review.',
   },
   {
     q: 'Is WorthIt free?',
@@ -44,9 +48,9 @@ const testimonials = [
     initials: 'AM',
   },
   {
-    quote: 'I typed my staples, compared nearby stores, and picked the cheaper one-stop trip in under a minute.',
+    quote: 'I saved the receipt after checkout and could see the store, the lines, and the total without digging through the bag.',
     name: 'Jordan L.',
-    detail: 'Early tester, list compare',
+    detail: 'Early tester, receipts',
     initials: 'JL',
   },
   {
@@ -89,11 +93,12 @@ const stars = '★★★★★';
           <h1>Worth it or walk away.</h1>
           <p class="hero-lead">
             Snap an item and see if the shelf price is worth it. Save compares Amazon, Walmart, and Target.
-            Flip checks resale on the same photo. Lists and receipts live in the same app.
+            Flip checks resale on the same photo. Receipts and Points live in the same app.
           </p>
           <div class="badge-row">
             <span class="badge">Save at the shelf</span>
             <span class="badge badge-mint">Flip for profit</span>
+            <span class="badge">Points and gift cards</span>
           </div>
           <div class="hero-actions">
             <div class="cta-stack">
@@ -174,9 +179,9 @@ const stars = '★★★★★';
       <div class="container">
         <div class="section-head">
           <p class="kicker">IN THE APP</p>
-          <h2>Save, Flip, lists, and receipts.</h2>
+          <h2>Save, Flip, receipts, and Points.</h2>
           <p>
-            The first job is the shelf decision. Flip, a grocery list, and a receipt snap are the same WorthIt app
+            The first job is the shelf decision. Flip, a receipt snap, and Points are the same WorthIt app
             when you need them.
           </p>
         </div>
@@ -217,17 +222,17 @@ const stars = '★★★★★';
         <div class="shot-strip shot-follow">
           <figure class="shot-card">
             <picture>
-              <source srcset="/screenshots/list.webp" type="image/webp" />
-              <img src="/screenshots/list.png" alt="WorthIt grocery list compare across nearby stores" width="360" height="728" loading="lazy" decoding="async" />
-            </picture>
-            <figcaption>List: cheapest one-stop trip</figcaption>
-          </figure>
-          <figure class="shot-card">
-            <picture>
               <source srcset="/screenshots/receipt.webp" type="image/webp" />
               <img src="/screenshots/receipt.png" alt="WorthIt receipt with store, items, and total" width="360" height="728" loading="lazy" decoding="async" />
             </picture>
             <figcaption>Receipt: log the whole run</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <picture>
+              <source srcset="/screenshots/points.webp" type="image/webp" />
+              <img src="/screenshots/points.png" alt="WorthIt Points screen with receipt earn, rewarded videos, and gift card redeem" width="360" height="728" loading="lazy" decoding="async" />
+            </picture>
+            <figcaption>Points: earn, then redeem</figcaption>
           </figure>
           <figure class="shot-card">
             <picture>
@@ -285,7 +290,7 @@ const stars = '★★★★★';
         <div class="section-head">
           <p class="kicker">FROM THE BLOG</p>
           <h2>Short guides, one idea each.</h2>
-          <p>Shelf vs Amazon checks, battery pack price checks, tool set price checks, diaper price checks, Christmas tree price checks, Christmas light price checks, coffee maker price checks, TV price checks, turkey price checks, air fryer price checks, paper towel pack prices, toy price checks, Thanksgiving grocery lists, clearance tags, Black Friday, flips, gas, and receipts.</p>
+          <p>Shelf vs Amazon checks, battery pack price checks, tool set price checks, diaper price checks, Christmas tree price checks, Christmas light price checks, coffee maker price checks, TV price checks, turkey price checks, air fryer price checks, paper towel pack prices, toy price checks, Thanksgiving grocery checks, clearance tags, Black Friday, flips, gas, and receipts.</p>
         </div>
         <ul class="blog-list blog-list-home">
           {blogPosts.map((post) => (
@@ -305,7 +310,7 @@ const stars = '★★★★★';
         <div class="section-head">
           <p class="kicker">FAQ</p>
           <h2>Simple answers.</h2>
-          <p>What WorthIt is, how a scan works, and what it costs.</p>
+          <p>What WorthIt is, how a scan works, Points, and what it costs.</p>
         </div>
         <div class="faq-list">
           {faqs.map((item) => (

@@ -46,7 +46,7 @@ When the prices are close, the store can still be the better trip. You can take 
 
 ## One pack is enough
 
-Photograph the pack you were already unsure about. Leave the rest of the peg. Milk, eggs, and bread are a different job: type that grocery list if you are choosing a store for staples. A battery pack in your hand is a Save photo.
+Photograph the pack you were already unsure about. Leave the rest of the peg. Milk, eggs, and bread are a different job: scan that staple if you are deciding on one item, then save the receipt after checkout. A battery pack in your hand is a Save photo.
 
 Open Flip on the same scan only if you plan to resell the pack. Batteries you will use, or put in a gift, stay on Save.
 

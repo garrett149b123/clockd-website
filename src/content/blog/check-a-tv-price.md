@@ -46,7 +46,7 @@ When the prices are close, the store can still be the better trip. You can take 
 
 ## One set is enough
 
-Photograph the television you were already unsure about. Leave the rest of the wall. A holiday meal is a different job: type that grocery list if you are choosing a store for the food. A set in front of you is a Save photo.
+Photograph the television you were already unsure about. Leave the rest of the wall. A holiday meal is a different job: scan the food you are holding, then save the receipt after checkout. A set in front of you is a Save photo.
 
 Open Flip on the same scan only if you plan to resell it. A television you will watch stays on Save.
 

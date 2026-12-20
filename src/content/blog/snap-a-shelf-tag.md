@@ -30,7 +30,7 @@ If the tag was not in the photo, you can add the shelf price yourself so the com
 
 ## After the first scan
 
-Save is the job the first time you open the app. The same photo can also open Flip if you are checking resale, or you can type a grocery list later and compare nearby stores for one trip. You do not need those on the first scan.
+Save is the job the first time you open the app. The same photo can also open Flip if you are checking resale. After checkout, a receipt snap can log the trip. You do not need those on the first scan.
 
 A useful habit is one scan per trip, on the item you were already unsure about. You are not trying to photograph the whole aisle. One clear tag is enough to learn whether the price in front of you is the one you want to pay.
 

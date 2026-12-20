@@ -14,7 +14,7 @@ export const SUPPORT_EMAIL = 'hello@isitworthit.io';
 
 export const DEFAULT_TITLE = 'WorthIt | Is the shelf price worth it?';
 export const DEFAULT_DESCRIPTION =
-  'Snap an item on iPhone. WorthIt shows if the shelf price is worth it, with Save, Flip, grocery lists, and receipts in the same app.';
+  'Snap an item on iPhone. WorthIt shows if the shelf price is worth it, with Save, Flip, receipts, and Points in the same app.';
 export const DEFAULT_OG_IMAGE = '/screenshots/save.png';
 
 export const CTA_PRIMARY = 'Download WorthIt Free on iPhone';

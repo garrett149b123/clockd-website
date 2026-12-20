@@ -46,7 +46,7 @@ When the prices are close, the store can still be the better trip. You can take 
 
 ## One box is enough
 
-Photograph the strand you were already unsure about. Leave the rest of the display. Milk, eggs, and bread are a different job: type that grocery list if you are choosing a store for staples. Lights in your hand are a Save photo.
+Photograph the strand you were already unsure about. Leave the rest of the display. Milk, eggs, and bread are a different job: scan that staple if you are deciding on one item, then save the receipt after checkout. Lights in your hand are a Save photo.
 
 Open Flip on the same scan only if you plan to resell the box. A strand you will hang stays on Save.
 

@@ -5,14 +5,14 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
 
 <BaseLayout
   title="Privacy Policy | WorthIt"
-  description="How WorthIt handles photos, accounts, scan history, and the providers used to check shelf prices."
+  description="How WorthIt handles photos, accounts, scan history, Points, gift card redemptions, ads, and the providers used to check shelf prices."
 >
   <main class="legal-page" id="main">
     <div class="container">
       <p class="kicker">WORTHIT</p>
       <h1>Privacy Policy</h1>
       <p class="legal-meta">
-        Effective date: May 10, 2026 | <a href="/">WorthIt home</a> | <a href="/terms">Terms of Service</a>
+        Effective date: December 20, 2026 | <a href="/">WorthIt home</a> | <a href="/terms">Terms of Service</a>
       </p>
       <div class="legal-shell">
         <p>
@@ -28,8 +28,9 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
         <p>
           WorthIt helps you evaluate products using photos, barcodes, and text you submit. Scan history is stored on
           your device unless you later use features that sync elsewhere. Cloud analysis, when enabled, sends your
-          inputs to our backend and to AI and lookup providers to produce results. We use Supabase for sign-in and
-          operational data such as usage limits when that is configured. We do not sell your personal information.
+          inputs to our backend and to AI and lookup providers to produce results. We use Supabase for sign-in,
+          usage limits, Points balances, and gift card redemptions when those features are configured. Free accounts
+          may see ads, including rewarded videos used to earn Points. We do not sell your personal information.
         </p>
         <h2>Information you provide</h2>
         <p>
@@ -40,8 +41,11 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
         <h2>Information collected automatically</h2>
         <p>
           When cloud analysis is enabled, we may store usage counts and plan or tier data tied to your account to
-          enforce daily limits. If we add analytics or crash reporting, we will update this Policy to name those tools
-          and what they collect.
+          enforce daily limits. If you use Points, we store your balance, earn and redeem history, rewarded-video
+          status, and anti-abuse checks tied to receipts and ads. If you request a gift card, we store the offer,
+          points spent, delivery email, and fulfillment status. Ads and rewarded videos may use device identifiers
+          and related diagnostics through our advertising provider. If we add analytics or crash reporting, we will
+          update this Policy to name those tools and what they collect.
         </p>
         <h2>On your device</h2>
         <p>
@@ -53,9 +57,10 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
         <h2>How we use information</h2>
         <p>
           We use it to run and improve the Service, authenticate accounts, enforce limits and security, generate product
-          and price-related insights, and show links to third-party retailers. We may use it to comply with law and
-          protect rights and safety. Third-party AI providers (for example Google Gemini) apply their own terms; check
-          their documentation for whether your content may be used to improve their models.
+          and price-related insights, award and redeem Points, fulfill gift cards, show ads, and show links to
+          third-party retailers. We may use it to comply with law and protect rights and safety. Third-party AI
+          providers (for example Google Gemini) apply their own terms; check their documentation for whether your
+          content may be used to improve their models.
         </p>
         <h2>Cloud analysis</h2>
         <p>
@@ -70,7 +75,8 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
         <h2>Third parties</h2>
         <p>
           Third parties we rely on may include Supabase (authentication, database, serverless functions), Google (Gemini
-          API), Open Food Facts (barcode product data), and our cloud hosting provider. Each has its own privacy policy.
+          API and advertising), Open Food Facts (barcode product data), gift card merchants or fulfillment partners,
+          and our cloud hosting provider. Each has its own privacy policy.
         </p>
         <h2>Retailer links</h2>
         <p>
@@ -80,9 +86,9 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
         </p>
         <h2>Retention</h2>
         <p>
-          On-device history remains until you delete it or remove the app. Account and quota data are kept while your
-          account is active and as needed for security and legal compliance. Log retention follows our hosting
-          provider’s practices unless law requires otherwise.
+          On-device history remains until you delete it or remove the app. Account, quota, Points, and gift card
+          redemption data are kept while your account is active and as needed for security, fulfillment, and legal
+          compliance. Log retention follows our hosting provider’s practices unless law requires otherwise.
         </p>
         <h2>Security</h2>
         <p>We use reasonable measures to protect information. No method of transmission or storage is completely secure.</p>

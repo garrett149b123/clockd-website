@@ -46,7 +46,7 @@ When the prices are close, the store can still be the better trip. You can take 
 
 ## One bird is enough
 
-Photograph the turkey you were already unsure about. The rest of the dinner is a typed grocery list: the sides, compared as a one-stop estimate at nearby grocers. Those list totals are estimates too. A bird in your hands is a Save photo.
+Photograph the turkey you were already unsure about. The rest of the dinner is the same kind of check: scan each side you are unsure about, then save the receipt after checkout. A bird in your hands is a Save photo.
 
 Open Flip on the same scan only if you plan to resell it. A turkey you will cook stays on Save.
 

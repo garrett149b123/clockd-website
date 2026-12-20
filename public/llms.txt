@@ -21,9 +21,10 @@ One photo answers: is this shelf price worth it? WorthIt shows a deal signal, a 
 ## Also included
 - Save: shelf price versus typical range and online comps
 - Flip: resale range and profit estimate on the same scan
-- Grocery list compare across nearby stores
 - Receipt trips: log store, line items, and total after checkout
 - Fuel: snap a pump price and see nearby gas stations. Nearby prices are estimates. Verify on the pump or sign.
+- WorthIt Points: sign in and save a qualifying grocery receipt from the last 24 hours. One receipt earn per day, up to 60 points. Free accounts can watch up to 5 rewarded videos a day (+10 points each) and can earn +50 bonus points after 5 straight days of finishing those ads.
+- Redeem Points: 80 points for 3 extra analyses, or 120 for 5. Ads still show on Free. A $10 gift card costs 10,000 points on Free, or 4,000 points after 60 days of WorthIt Pro. One gift card per account, emailed after review, while stock lasts.
 
 ## Pricing
 Free to download with a daily analysis limit. WorthIt Pro unlocks a higher daily limit and ad-free analyzing. No credit card required to download.
@@ -33,7 +34,7 @@ Search engines and AI answer bots are allowed. See /robots.txt (Allow: / for *, 
 
 ## Pages
 - /: Marketing landing page
-- /blog: Short tutorials (shelf vs Amazon/Walmart/Target, battery pack price checks, tool set price checks, diaper price checks, Christmas tree price checks, Christmas light price checks, coffee maker price checks, TV price checks, turkey price checks, air fryer price checks, paper towel pack prices, toy price checks, Thanksgiving grocery lists, clearance price checks, Black Friday checks, flips, gas, grocery lists, and receipts)
+- /blog: Short tutorials (shelf vs Amazon/Walmart/Target, battery pack price checks, tool set price checks, diaper price checks, Christmas tree price checks, Christmas light price checks, coffee maker price checks, TV price checks, turkey price checks, air fryer price checks, paper towel pack prices, toy price checks, Thanksgiving grocery checks, clearance price checks, Black Friday checks, flips, gas, and receipts)
 - /privacy: Privacy policy
 - /terms: Terms of service
 - /app-ads.txt: Authorized digital sellers

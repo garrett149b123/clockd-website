@@ -46,7 +46,7 @@ When the prices are close, the store can still be the better trip. You can take 
 
 ## One case is enough
 
-Photograph the set you were already unsure about. Leave the rest of the aisle. Milk, eggs, and bread are a different job: type that grocery list if you are choosing a store for staples. A tool case in front of you is a Save photo.
+Photograph the set you were already unsure about. Leave the rest of the aisle. Milk, eggs, and bread are a different job: scan that staple if you are deciding on one item, then save the receipt after checkout. A tool case in front of you is a Save photo.
 
 Open Flip on the same scan only if you plan to resell the case. Tools you will use, or give as a gift, stay on Save.
 

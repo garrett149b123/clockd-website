@@ -46,7 +46,7 @@ When the prices are close, the store can still be the better trip. You can take 
 
 ## One box is enough
 
-Photograph the box you were already unsure about. Leave the rest of the aisle. Milk, eggs, and bread are a different job: type that grocery list if you are choosing a store for staples. A diaper box in your hand is a Save photo.
+Photograph the box you were already unsure about. Leave the rest of the aisle. Milk, eggs, and bread are a different job: scan that staple if you are deciding on one item, then save the receipt after checkout. A diaper box in your hand is a Save photo.
 
 Open Flip on the same scan only if you plan to resell the box. Diapers you will use stay on Save.
 

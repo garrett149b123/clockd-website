@@ -40,7 +40,7 @@ When the prices are close, the store can still be the better trip. You already h
 
 ## One toy is enough
 
-Photograph the one gift you were already unsure about. Leave the rest of the endcap. A holiday dinner is a different job: type that grocery list if you are choosing a store for the meal. A toy in your hand is a Save photo.
+Photograph the one gift you were already unsure about. Leave the rest of the endcap. A holiday dinner is a different job: scan the food you are holding, then save the receipt after checkout. A toy in your hand is a Save photo.
 
 Open Flip on the same scan only if you plan to resell the item. A gift you will give stays on Save.
 

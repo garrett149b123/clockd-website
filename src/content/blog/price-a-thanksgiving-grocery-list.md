@@ -1,43 +1,38 @@
 ---
-title: Price a Thanksgiving grocery list before you pick the store
-description: A sale on one holiday item does not make that store the cheapest trip. Type the dinner list in WorthIt and compare a one-stop estimate at nearby grocers.
+title: Check Thanksgiving grocery prices before you buy the dinner
+description: A sale on one holiday item does not make the whole dinner a deal. Scan the bird and the sides in WorthIt, then save the receipt after checkout.
 pubDate: 2026-11-05
+updatedDate: 2026-12-20
 ogImage: /blog/price-a-thanksgiving-grocery-list-banner.jpg
 heroImage: /blog/price-a-thanksgiving-grocery-list-banner.jpg
 heroAlt: Pumpkin, cranberries, potatoes, and a blank paper tag on a dark counter
 heroStyle: banner
 ---
 
-A Thanksgiving ad usually shouts about one thing: the bird, the pie, or a can on the endcap. That number can be real and still be a bad reason to choose the store. The rest of the dinner is where the trip gets expensive.
+A Thanksgiving ad usually shouts about one thing: the bird, the pie, or a can on the endcap. That number can be real and still be a bad reason to fill the cart. The rest of the dinner is where the trip gets expensive.
 
-WorthIt can price the short list before you drive.
+WorthIt no longer prices a typed dinner list. Check the items you are actually holding, one photo at a time.
 
-## What to type
+## What to photograph
 
-Open the grocery list and add the dinner you will actually cook. Turkey or a roast, potatoes, stuffing, cranberries, butter, a pie filling. Keep each line the thing you buy. Put a brand on the line only when you need that exact item. Otherwise WorthIt prices a typical staple, not a specific box.
+Open WorthIt and snap the item in front of you. Turkey or a roast, potatoes, stuffing, cranberries. Include the shelf tag when you can. Keep each scan the thing you will actually cook.
 
-Set the quantity on the line when you need more than one. Do not type the item twice. The list holds up to 12 items, so leave off the snacks you are not deciding today.
+This check is a photo. It is not a typed sale tag, and it is not a one-stop total for the whole meal.
 
-Allow location when the phone asks. Nearby grocers come from where you are. If location stays off, WorthIt cannot find the stores for that trip. The compare uses your signed-in WorthIt account, and the whole list counts as one analysis, not one per item.
-
-This check is typed. It is not a photo of a sale tag.
+Allow location when the phone asks if you want nearby context on a Save result. Those nearby prices are estimates.
 
 ## What you get back
 
-WorthIt looks for grocers near you and prices the basket it can:
+WorthIt names the item, then shows a deal signal, a typical range, and Amazon, Walmart, and Target comps. Those comps are estimates. They answer one product. They do not pick the store for the whole dinner.
 
-- A one-stop result, with an estimated total for the list at that store.
-- The other nearby grocers it could price, so you can see the trip beside the winner.
-- A note when splitting the list across stores might cost less. An extra stop is often not worth that gap.
+If a row looks cheaper, treat that as a reason to check the number, not as the price the register will charge.
 
-Those totals are estimates for typical staples. They are not the live register price, and they are not a promise that every item is on the shelf. A line with a brand is the one WorthIt treats as specific. If a row looks cheaper, treat that as a reason to check the store, not as the number the register will charge.
+## After the shop
 
-## Pick the store, or check one tag
+Snap the receipt and save the trip. Activity keeps the store, the lines, and the total so next week’s shop is easier to remember. A qualifying grocery receipt can also earn Points once per day.
 
-If one store can cover the dinner at a total you are fine with, go there. If the winner is far and a closer store is only a little higher, the closer trip can still be the better one. Read the estimate, then decide if a second stop is actually on your way.
+## Pick the item, then keep the trip
 
-Use a Save photo only when you are already in the aisle, holding one item, and the question is that tag versus Amazon, Walmart, or Target. Those comps are estimates too. They answer one product. They do not pick the store for the whole dinner.
+Scan the bird and the sides you were already unsure about. Leave the snacks you are not deciding today. One clear tag is enough for each item. One receipt is enough after checkout.
 
-Run the list before you leave, on the dinner you are about to shop. You are not trying to price the whole holiday catalog. One short list is enough to stop a single advertised item from choosing the trip.
-
-Download WorthIt free on iPhone and price the dinner list before you choose a store.
+Download WorthIt free on iPhone and check the dinner items before they go in the cart.

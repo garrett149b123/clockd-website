@@ -1,35 +1,36 @@
 ---
-title: Compare a grocery list at nearby stores
-description: Type the staples you need. WorthIt prices the whole list at nearby grocers and shows a one-stop estimate so you can pick the trip.
+title: Check grocery staples one item at a time
+description: WorthIt no longer compares a typed grocery list. Scan the staple in front of you, then save the receipt after checkout.
 pubDate: 2026-10-25
+updatedDate: 2026-12-20
 ---
 
-You already know the items. The open question is which nearby store is the simpler trip for the whole list, not which aisle has one cheaper can. WorthIt does that as a list, not as a pile of separate scans.
+You already know the staples. The open question used to be a typed list compared at nearby stores. WorthIt retired that list compare. The current app checks one item at the shelf, then lets you save the receipt after you pay.
 
-## What to type
+## What to photograph
 
-Open the grocery list and add the staples by name. Milk, eggs, bread. Keep each line the thing you actually buy. A brand belongs on the line only when you need that exact item. Otherwise WorthIt prices a typical staple, not a specific box.
+Open WorthIt and snap the staple you are deciding on. Milk, eggs, bread. Include the shelf tag when you can. A brand belongs in the photo when you need that exact item.
 
-You can add up to 12 items. Quantity matters when you need more than one, so set it on the line instead of typing the item twice.
+This check is a photo, not a typed basket. One scan answers whether that tag is worth it. It does not price every item on a shopping list.
 
-This check is not a photo. A shelf tag is still a scan. A list is typed, then compared in one pass.
-
-Allow location when the phone asks. Nearby grocers come from where you are. If location stays off, WorthIt cannot find the stores for that trip. The compare also uses your signed-in WorthIt account, and the whole list counts as one analysis, not one per item.
+Allow location if the phone asks and you want nearby store context on a Save result. Nearby prices are estimates. They are not the live register price.
 
 ## What you get back
 
-WorthIt looks for grocers near you and prices the basket it can:
+WorthIt names the item, then shows:
 
-- A one-stop result, with an estimated total for the list at that store.
-- The other nearby grocers it could price, so you can see the trip beside the winner.
-- A note when splitting the list across stores might cost less. An extra stop is often not worth that gap. Read the estimate, then decide if the second store is actually on your way.
+- A deal signal, so you are not decoding a spreadsheet in the aisle.
+- A typical price range.
+- Online comps from Amazon, Walmart, and Target.
 
-Those totals are estimates for typical staples at nearby grocers. They are not the live register price, and they are not a promise that every item is on the shelf. If you typed a brand, that line is the one WorthIt treats as specific.
+Those comps are estimates. Use them to decide, then confirm if you are about to spend real money.
 
-## One trip or two
+## After checkout
 
-If one store can cover the list at a total you are fine with, go there. If the winner is far and a closer store is only a little higher, the closer trip can still be the better one. The screen is there so you do not have to open a different app for every item.
+Snap the grocery receipt and tap **Save trip**. Activity keeps the store, the lines, and the total. A qualifying receipt from the last 24 hours can also earn WorthIt Points once per day.
 
-Run it before you leave, on the list you are about to shop. You are not trying to price the whole store.
+## One item, then the trip
 
-Download WorthIt free on iPhone and try one list before the next grocery trip.
+If the tag sits under the typical range and under the online comps, buying it can be the simpler call. If the tag is higher, put it back. After the shop, one receipt photo is enough to keep the trip.
+
+Download WorthIt free on iPhone and check one staple the next time you shop.

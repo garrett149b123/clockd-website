@@ -42,7 +42,7 @@ When the prices are close, the store can still be the better trip. You can take 
 
 ## One pack is enough
 
-Photograph the pack you were already unsure about. Leave the rest of the aisle. A typed grocery list is a different job: it compares nearby grocers for staples such as milk, eggs, and bread. A paper towel pack in your hand is a Save photo.
+Photograph the pack you were already unsure about. Leave the rest of the aisle. Milk, eggs, and bread are a different job: scan that staple if you are deciding on one item, then save the receipt after checkout. A paper towel pack in your hand is a Save photo.
 
 Open Flip on the same scan only if you plan to resell the pack. Rolls you will use stay on Save.
 

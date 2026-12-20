@@ -46,7 +46,7 @@ When the prices are close, the store can still be the better trip. You can take 
 
 ## One machine is enough
 
-Photograph the coffee maker you were already unsure about. Leave the rest of the display. Milk, eggs, and bread are a different job: type that grocery list if you are choosing a store for staples. A brewer in your hand is a Save photo.
+Photograph the coffee maker you were already unsure about. Leave the rest of the display. Milk, eggs, and bread are a different job: scan that staple if you are deciding on one item, then save the receipt after checkout. A brewer in your hand is a Save photo.
 
 Open Flip on the same scan only if you plan to resell the box. A machine you will use stays on Save.
 

@@ -1,7 +1,8 @@
 ---
 title: Log a receipt after checkout
-description: Photograph the paper receipt. WorthIt pulls the store, the lines, and the total so the trip is saved. Then you can check a line or add staples to a list.
+description: Photograph the paper receipt. WorthIt pulls the store, the lines, and the total so the trip is saved. A qualifying grocery receipt can also earn Points.
 pubDate: 2026-10-27
+updatedDate: 2026-12-20
 ogImage: /blog/receipt-in-app.png
 heroImage: /blog/receipt-in-app.webp
 heroAlt: WorthIt receipt screen showing the store, item lines, and trip total
@@ -34,13 +35,13 @@ Tap **Save trip** when the lines look right. The receipt lands in Activity so yo
 From there you have two useful paths:
 
 - Tap a line to run a Save check on that item if you want to know how the paid price compares later. That uses one analysis from today’s allowance.
-- Add the lines to a grocery list when you want those staples on the next trip compare.
+- If you are signed in and the grocery receipt qualifies, WorthIt can award Points once per day. Open Points to see the balance and redeem for extra analyses or a gift card when stock is available.
 
 You do not need both. Saving the trip is enough the first time.
 
 ## When a receipt scan helps
 
-Use it after a shop you want to remember: a weekly run, a stop you might return to, or a total you want next to next week’s list. Skip it when you only care about the shelf price before the item goes in the cart. That is still a Save photo of the tag.
+Use it after a shop you want to remember: a weekly run, a stop you might return to, or a total you want to open later. Skip it when you only care about the shelf price before the item goes in the cart. That is still a Save photo of the tag.
 
 One clear receipt at the end of the trip is enough. You are not photographing every bag.
 

@@ -42,6 +42,6 @@ Look at the package before you trust a low number. A crushed box, an open seal, 
 
 You are not trying to photograph the whole clearance rack. One item you were already unsure about is enough. Clearance gets expensive when every sticker feels like a deadline.
 
-Skip this check when you only want to know which nearby grocer is cheaper for a whole list of staples. That is a typed grocery list, not a photo of one tag. For a single clearance item, Save is the check.
+Skip this check when you only want a record of what you already paid. That is a receipt photo after checkout, not a photo of one clearance tag. For a single clearance item, Save is the check.
 
 Download WorthIt free on iPhone and try it the next time a clearance sticker makes you hesitate.
