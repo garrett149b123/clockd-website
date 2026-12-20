@@ -172,6 +172,18 @@ img {
   color: #fff;
 }
 
+.nav-download {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+}
+
+.nav-download .btn-lime {
+  padding: 0.55rem 0.95rem;
+  font-size: 0.85rem;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -352,6 +364,23 @@ img {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--text-muted);
+}
+
+.rating-note-cta {
+  margin-top: 0;
+}
+
+.rating-note-nav {
+  margin-top: 0;
+  font-size: 0.68rem;
+  justify-content: flex-end;
+  text-align: right;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.rating-note-on-dark {
+  color: #cbd5e1;
 }
 
 .rating-stars {
@@ -1084,6 +1113,29 @@ img {
   gap: 0.45rem;
 }
 
+.blog-cta-top {
+  margin-top: 1.15rem;
+  margin-bottom: 0.35rem;
+}
+
+.blog-head .blog-cta-top {
+  align-items: center;
+}
+
+.related-posts {
+  margin-top: 2.5rem;
+}
+
+.related-posts h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.9rem;
+}
+
+.related-posts .blog-list {
+  max-width: none;
+  margin: 0;
+}
+
 @media (max-width: 900px) {
   .hero-grid,
   .feature-card {
@@ -1104,6 +1156,10 @@ img {
   }
 
   .nav-links .hide-mobile {
+    display: none;
+  }
+
+  .rating-note-nav {
     display: none;
   }
 }

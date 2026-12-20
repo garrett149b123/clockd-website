@@ -56,3 +56,9 @@ export function formatRatingLabel(rating: number, count: number): string {
   const countText = count === 1 ? '1 rating' : `${count} ratings`;
   return `${ratingText} on the App Store, ${countText}`;
 }
+
+export function formatNavRatingLabel(rating: number, count: number): string {
+  const ratingText = rating.toFixed(1);
+  const countText = count === 1 ? '1 rating' : `${count} ratings`;
+  return `${ratingText}, ${countText}`;
+}

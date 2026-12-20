@@ -3,14 +3,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import {
   APP_STORE_URL,
-  CTA_MICRO,
-  CTA_PRIMARY,
   SUPPORT_EMAIL,
 } from '../data/site';
-import { formatRatingLabel, getAppStoreRating } from '../lib/appStoreRating';
+import DownloadCta from '../components/DownloadCta.astro';
+import { getAppStoreRating } from '../lib/appStoreRating';
 
 const storeRating = await getAppStoreRating();
-const ratingLabel = formatRatingLabel(storeRating.rating, storeRating.count);
 const ratingCountLabel =
   storeRating.count === 1 ? '1 rating' : `${storeRating.count} ratings`;
 const blogPosts = (await getCollection('blog'))
@@ -74,7 +72,6 @@ const faqLd = {
   })),
 };
 
-const stars = '★★★★★';
 ---
 
 <BaseLayout faqJsonLd={faqLd} appStoreRating={storeRating}>
@@ -101,20 +98,9 @@ const stars = '★★★★★';
             <span class="badge">Points and gift cards</span>
           </div>
           <div class="hero-actions">
-            <div class="cta-stack">
-              <a class="btn btn-lime btn-hero" href={APP_STORE_URL}>{CTA_PRIMARY}</a>
-              <p class="cta-micro">{CTA_MICRO}</p>
-            </div>
+            <DownloadCta rating={storeRating} />
             <a class="btn btn-ghost" href="#see-it">Watch a scan</a>
           </div>
-          <p
-            class="rating-note"
-            data-app-store-rating
-            aria-label={`Rated ${storeRating.rating.toFixed(1)} out of 5 on the App Store from ${ratingCountLabel}`}
-          >
-            <span class="rating-stars" aria-hidden="true">{stars}</span>
-            <span data-app-store-rating-value>{ratingLabel}</span>
-          </p>
         </div>
         <div class="hero-phone-wrap">
           <div class="demo-reel" aria-label="WorthIt scan demo: home to Save result">
@@ -329,10 +315,7 @@ const stars = '★★★★★';
         Snap an item. WorthIt compares the shelf price to Amazon, Walmart, and Target before you buy.
       </p>
       <p>Free to download. Daily scan limit on the free plan. WorthIt Pro if you scan a lot.</p>
-      <div class="cta-stack cta-stack-center">
-        <a class="btn btn-lime btn-hero" href={APP_STORE_URL}>{CTA_PRIMARY}</a>
-        <p class="cta-micro cta-micro-on-dark">{CTA_MICRO}</p>
-      </div>
+      <DownloadCta rating={storeRating} onDark centered />
     </section>
   </main>
 </BaseLayout>

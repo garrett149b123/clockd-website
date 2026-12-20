@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import DownloadCta from '../../components/DownloadCta.astro';
 import { getCollection, render } from 'astro:content';
-import { APP_STORE_URL, CTA_MICRO, CTA_PRIMARY, SITE_URL, SUPPORT_EMAIL } from '../../data/site';
+import { SITE_URL, SUPPORT_EMAIL } from '../../data/site';
+import { getAppStoreRating } from '../../lib/appStoreRating';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -16,6 +18,11 @@ const { Content } = await render(post);
 const published = post.data.pubDate.toISOString();
 const modified = (post.data.updatedDate ?? post.data.pubDate).toISOString();
 const pageUrl = `${SITE_URL}/blog/${post.id}`;
+const storeRating = await getAppStoreRating();
+const relatedPosts = (await getCollection('blog'))
+  .filter((entry) => entry.id !== post.id)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
 
 const articleJsonLd = {
   '@context': 'https://schema.org',
@@ -45,6 +52,7 @@ const articleJsonLd = {
   ogImage={post.data.ogImage}
   ogType="article"
   articleJsonLd={articleJsonLd}
+  appStoreRating={storeRating}
 >
   <main id="main" class="blog-page">
     <article class="container blog-article">
@@ -59,6 +67,9 @@ const articleJsonLd = {
             timeZone: 'UTC',
           })}
         </time>
+        <div class="blog-cta blog-cta-top">
+          <DownloadCta rating={storeRating} />
+        </div>
       </header>
       {post.data.heroImage && (
         <figure class:list={['blog-hero', post.data.heroStyle === 'banner' && 'blog-hero-banner']}>
@@ -76,9 +87,23 @@ const articleJsonLd = {
         <Content />
       </div>
       <div class="blog-cta">
-        <a class="btn btn-lime btn-hero" href={APP_STORE_URL}>{CTA_PRIMARY}</a>
-        <p class="cta-micro">{CTA_MICRO}</p>
+        <DownloadCta rating={storeRating} />
       </div>
+      {relatedPosts.length > 0 && (
+        <aside class="related-posts" aria-labelledby="related-posts-heading">
+          <h2 id="related-posts-heading">Related guides</h2>
+          <ul class="blog-list">
+            {relatedPosts.map((related) => (
+              <li>
+                <article class="blog-card">
+                  <h3><a href={`/blog/${related.id}`}>{related.data.title}</a></h3>
+                  <p>{related.data.description}</p>
+                </article>
+              </li>
+            ))}
+          </ul>
+        </aside>
+      )}
     </article>
   </main>
 </BaseLayout>

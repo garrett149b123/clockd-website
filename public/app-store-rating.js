@@ -19,10 +19,16 @@
       var countRounded = Math.round(count);
       var countText = countRounded === 1 ? '1 rating' : countRounded + ' ratings';
       var label = ratingText + ' on the App Store, ' + countText;
+      var compactLabel = ratingText + ', ' + countText;
 
       nodes.forEach(function (el) {
         var value = el.querySelector('[data-app-store-rating-value]');
-        if (value) value.textContent = label;
+        if (value) {
+          value.textContent =
+            el.getAttribute('data-app-store-rating-format') === 'compact'
+              ? compactLabel
+              : label;
+        }
         el.setAttribute(
           'aria-label',
           'Rated ' + ratingText + ' out of 5 on the App Store from ' + countText,

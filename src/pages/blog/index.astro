@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import DownloadCta from '../../components/DownloadCta.astro';
 import { getCollection } from 'astro:content';
 import { SITE_URL } from '../../data/site';
+import { getAppStoreRating } from '../../lib/appStoreRating';
 
 const posts = (await getCollection('blog')).sort(
   (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
@@ -10,15 +12,19 @@ const posts = (await getCollection('blog')).sort(
 const title = 'WorthIt blog | Shelf checks and flips';
 const description =
   'Short WorthIt tutorials: photograph a shelf tag and decide if it is worth it, check resale before you flip an item, or log a receipt after checkout.';
+const storeRating = await getAppStoreRating();
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} appStoreRating={storeRating}>
   <main id="main" class="blog-page">
     <div class="container">
       <header class="section-head blog-head">
         <p class="kicker">BLOG</p>
         <h1>Short guides for the aisle.</h1>
-        <p>One idea a week. Scan, decide, then get back to shopping.</p>
+        <p>A few short guides a week. Scan, decide, then get back to shopping.</p>
+        <div class="blog-cta blog-cta-top">
+          <DownloadCta rating={storeRating} centered />
+        </div>
       </header>
       <ul class="blog-list">
         {posts.map((post) => (

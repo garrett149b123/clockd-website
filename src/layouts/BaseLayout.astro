@@ -17,7 +17,7 @@ import {
   YOUTUBE_URL,
 } from '../data/site';
 import type { AppStoreRating } from '../lib/appStoreRating';
-import { FALLBACK_APP_STORE_RATING } from '../lib/appStoreRating';
+import { formatNavRatingLabel, getAppStoreRating } from '../lib/appStoreRating';
 
 interface Props {
   title?: string;
@@ -43,8 +43,13 @@ const {
   faqJsonLd,
   articleJsonLd,
   ogType = 'website',
-  appStoreRating = FALLBACK_APP_STORE_RATING,
+  appStoreRating,
 } = Astro.props;
+
+const resolvedRating = appStoreRating ?? (await getAppStoreRating());
+const headerRatingLabel = formatNavRatingLabel(resolvedRating.rating, resolvedRating.count);
+const headerRatingCountLabel =
+  resolvedRating.count === 1 ? '1 rating' : `${resolvedRating.count} ratings`;
 
 const canonical = new URL(Astro.url.pathname, Astro.site ?? SITE_URL);
 const ogImageUrl = new URL(ogImage, Astro.site ?? SITE_URL).href;
@@ -61,8 +66,8 @@ const softwareLd = {
   description,
   aggregateRating: {
     '@type': 'AggregateRating',
-    ratingValue: appStoreRating.rating,
-    ratingCount: appStoreRating.count,
+    ratingValue: resolvedRating.rating,
+    ratingCount: resolvedRating.count,
     bestRating: 5,
     worstRating: 1,
   },
@@ -165,7 +170,18 @@ const jsonLdPayload = {
           <a class="hide-mobile" href="/#built-by">Built by</a>
           <a class="hide-mobile" href="/blog">Blog</a>
           <a class="hide-mobile" href="/#faq">FAQ</a>
-          <a class="btn btn-lime" href={APP_STORE_URL}>Download free</a>
+          <div class="nav-download">
+            <a class="btn btn-lime" href={APP_STORE_URL}>Download free</a>
+            <p
+              class="rating-note rating-note-nav"
+              data-app-store-rating
+              data-app-store-rating-format="compact"
+              aria-label={`Rated ${resolvedRating.rating.toFixed(1)} out of 5 on the App Store from ${headerRatingCountLabel}`}
+            >
+              <span class="rating-stars" aria-hidden="true">★★★★★</span>
+              <span data-app-store-rating-value>{headerRatingLabel}</span>
+            </p>
+          </div>
         </nav>
       </div>
     </header>
@@ -236,6 +252,6 @@ const jsonLdPayload = {
         </div>
       </div>
     </footer>
-    {isHome && <script src="/app-store-rating.js" defer></script>}
+    <script src="/app-store-rating.js" defer></script>
   </body>
 </html>

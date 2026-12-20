@@ -1,0 +1,36 @@
+---
+import { APP_STORE_URL, CTA_MICRO, CTA_PRIMARY } from '../data/site';
+import { formatRatingLabel, type AppStoreRating } from '../lib/appStoreRating';
+
+interface Props {
+  rating: AppStoreRating;
+  label?: string;
+  onDark?: boolean;
+  centered?: boolean;
+  showMicro?: boolean;
+}
+
+const {
+  rating,
+  label = CTA_PRIMARY,
+  onDark = false,
+  centered = false,
+  showMicro = true,
+} = Astro.props;
+
+const ratingLabel = formatRatingLabel(rating.rating, rating.count);
+const ratingCountLabel = rating.count === 1 ? '1 rating' : `${rating.count} ratings`;
+---
+
+<div class:list={['cta-stack', centered && 'cta-stack-center']}>
+  <a class="btn btn-lime btn-hero" href={APP_STORE_URL}>{label}</a>
+  <p
+    class:list={['rating-note', 'rating-note-cta', onDark && 'rating-note-on-dark']}
+    data-app-store-rating
+    aria-label={`Rated ${rating.rating.toFixed(1)} out of 5 on the App Store from ${ratingCountLabel}`}
+  >
+    <span class="rating-stars" aria-hidden="true">★★★★★</span>
+    <span data-app-store-rating-value>{ratingLabel}</span>
+  </p>
+  {showMicro && <p class:list={['cta-micro', onDark && 'cta-micro-on-dark']}>{CTA_MICRO}</p>}
+</div>
