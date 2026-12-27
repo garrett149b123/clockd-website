@@ -12,7 +12,7 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
       <p class="kicker">WORTHIT</p>
       <h1>Privacy Policy</h1>
       <p class="legal-meta">
-        Effective date: December 20, 2026 | <a href="/">WorthIt home</a> | <a href="/terms">Terms of Service</a>
+        Effective date: December 27, 2026 | <a href="/">WorthIt home</a> | <a href="/terms">Terms of Service</a>
       </p>
       <div class="legal-shell">
         <p>
@@ -26,11 +26,11 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
         </p>
         <h2>Summary</h2>
         <p>
-          WorthIt helps you evaluate products using photos, barcodes, and text you submit. Scan history is stored on
-          your device unless you later use features that sync elsewhere. Cloud analysis, when enabled, sends your
-          inputs to our backend and to AI and lookup providers to produce results. We use Supabase for sign-in,
-          usage limits, Points balances, and gift card redemptions when those features are configured. Free accounts
-          may see ads, including rewarded videos used to earn Points. We do not sell your personal information.
+          WorthIt helps you evaluate products using photos, barcodes, and text you submit. To do that, your inputs are
+          sent to our backend and to AI and price lookup providers. If you are signed in, your scan history syncs to your
+          account. Prices you confirm can be shared with other shoppers, without your name, and you can turn that off. We
+          keep the city and store for a scan, not your exact GPS location. Free accounts may see ads. We do not sell your
+          personal information, and you can delete your account at any time.
         </p>
         <h2>Information you provide</h2>
         <p>
@@ -40,19 +40,51 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
         </p>
         <h2>Information collected automatically</h2>
         <p>
-          When cloud analysis is enabled, we may store usage counts and plan or tier data tied to your account to
-          enforce daily limits. If you use Points, we store your balance, earn and redeem history, rewarded-video
-          status, and anti-abuse checks tied to receipts and ads. If you request a gift card, we store the offer,
-          points spent, delivery email, and fulfillment status. Ads and rewarded videos may use device identifiers
-          and related diagnostics through our advertising provider. If we add analytics or crash reporting, we will
-          update this Policy to name those tools and what they collect.
+          We store usage counts and plan or tier data tied to your account to enforce daily limits. If you use Points,
+          we store your balance, earn and redeem history, rewarded-video status, and anti-abuse checks tied to receipts
+          and ads, such as the store, date, and total of a receipt you submit for Points. If you request a gift card, we
+          store the offer, points spent, delivery email, and fulfillment status. If you report a bad result, we store
+          your note and the product it was about. With each synced scan we also store basic details such as the app
+          version, time zone, and time of the scan.
+        </p>
+        <p>
+          The WorthIt website uses Vercel Web Analytics to count visits and see which pages are used. The app does not
+          use a separate analytics or crash reporting tool.
+        </p>
+        <h2>Location</h2>
+        <p>
+          If you allow location access, the app uses your location when you scan to find nearby stores. For that
+          lookup, your coordinates are sent to our backend and to the map providers listed below. We do not save those
+          coordinates in our database. For a synced scan we save the city, state or region, country, and store. Your phone
+          keeps the location of a scan in the app until you clear your scans or delete the app. Scan results can also list
+          nearby stores and how far away they were. You can turn location off in your device settings and still scan.
+        </p>
+        <p>
+          On December 27, 2026 we removed the exact coordinates and ZIP codes that earlier versions of the app had saved
+          with synced scans.
+        </p>
+        <h2>Shared shopper prices</h2>
+        <p>
+          WorthIt can show what other shoppers paid. When you are signed in, prices you confirm and prices from receipts
+          you save can be added to this shared pricing data, along with the product, store, city, and date. Other
+          users see combined prices by store and never see your name, email, photo, or location. Sharing is on by default.
+          To stop, turn off “Contribute to pricing database” in Settings, or turn off “Share store location” to leave out
+          your city. In versions before 1.0.22 these switches did not fully work. If you use an earlier version, email us
+          and we will turn sharing off and remove your shared prices. Averages that were already calculated do not
+          identify you and may remain.
+        </p>
+        <h2>Ads</h2>
+        <p>
+          Free accounts may see banner and rewarded video ads from Google AdMob. Versions 1.0.22 and later may also show
+          ads through Unity LevelPlay and its ad network. These companies may receive device information, IP address,
+          general location based on IP address, and how you interact with ads. We ask Google for non-personalized ads. The
+          app does not ask for permission to track you across other companies’ apps and websites. WorthIt Pro removes ads.
         </p>
         <h2>On your device</h2>
         <p>
-          The app saves your analysis results and related data locally. When you are signed in, scan history (including
-          saved-for-later and purchased markers, and location captured for a scan when you allow it) may sync to your
-          account so it can be restored on another device. You can clear saved activity from Settings on this device;
-          signed-in users may also remove synced copies from the cloud when clearing.
+          The app saves your analysis results, photos, and receipts locally. When you are signed in, scan history
+          (including saved-for-later and purchased markers) syncs to your account so it can be restored on another device.
+          Clearing your scans in Settings removes them from this device and, if you are signed in, from your account.
         </p>
         <h2>How we use information</h2>
         <p>
@@ -64,20 +96,25 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
         </p>
         <h2>Cloud analysis</h2>
         <p>
-          When enabled and you are signed in (or when a custom analysis endpoint is configured), your image (if any),
-          text query, mode (for example Save or Flip), and approximate location (when you grant permission) may be sent
-          to our backend (for example Supabase Edge Functions). Our backend may call Google Gemini for interpretation.
-          For barcode-only lookups, we may send the barcode to Open Food Facts (or similar databases) with minimal
-          technical headers required by that service. Results are returned to your app. Server or provider logs may
-          temporarily retain related metadata. Signed-in scan history may also store structured fields such as product
-          name, prices you confirm, store context, and location metadata for your account.
+          When you scan, your image (if any), text, mode (for example Save or Flip), and location (when you allow it) are
+          sent to our backend. We send the image and text to Google Gemini to identify the item or read the receipt. We
+          send barcodes to Open Food Facts, and product names to price search providers. We do not store your scan photos on
+          our servers. Server or provider logs may temporarily keep related technical data.
         </p>
-        <h2>Third parties</h2>
-        <p>
-          Third parties we rely on may include Supabase (authentication, database, serverless functions), Google (Gemini
-          API and advertising), Open Food Facts (barcode product data), gift card merchants or fulfillment partners,
-          and our cloud hosting provider. Each has its own privacy policy.
-        </p>
+        <h2>Who we share information with</h2>
+        <p>These companies process information so the Service can work. Each has its own privacy policy.</p>
+        <ul>
+          <li><strong>Supabase</strong>: accounts, database, and backend.</li>
+          <li><strong>Google Gemini</strong>: photos, receipts, and text you submit for analysis.</li>
+          <li><strong>SerpApi</strong>: product names for price searches, and coordinates for nearby store searches.</li>
+          <li><strong>eBay</strong>: product names for resale price searches.</li>
+          <li><strong>OpenStreetMap services</strong> (Overpass and Nominatim): coordinates for nearby store and city lookups.</li>
+          <li><strong>Open Food Facts</strong>: barcodes.</li>
+          <li><strong>RevenueCat and Apple</strong>: subscription purchases and status, linked to your account ID.</li>
+          <li><strong>Google AdMob and Unity LevelPlay</strong>: ads for free accounts, as described above.</li>
+          <li><strong>Gift card merchants or fulfillment partners</strong>: the details needed to send a gift card you request.</li>
+          <li><strong>Vercel</strong>: website hosting and website analytics.</li>
+        </ul>
         <h2>Retailer links</h2>
         <p>
           The Service may open third-party sites (for example Amazon, Walmart, Target, Kroger, or eBay) in your browser.
@@ -86,9 +123,18 @@ import { SITE_URL, SUPPORT_EMAIL } from '../data/site';
         </p>
         <h2>Retention</h2>
         <p>
-          On-device history remains until you delete it or remove the app. Account, quota, Points, and gift card
-          redemption data are kept while your account is active and as needed for security, fulfillment, and legal
-          compliance. Log retention follows our hosting provider’s practices unless law requires otherwise.
+          On-device history remains until you delete it or remove the app. Synced scans are deleted after about 180 days.
+          Receipt checks for Points are deleted after about 14 days, and records of Points attempts after about 30 days.
+          Account, Points, and gift card records are kept while your account is active. Combined shopper prices that do
+          not identify you may be kept longer. Provider logs and backups follow those providers’ own schedules.
+        </p>
+        <h2>Deleting your account</h2>
+        <p>
+          In version 1.0.22 and later, go to Settings and tap “Delete account.” In any version, you can email
+          <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> from your account’s address and we will delete it for you. Deleting your account removes your login, synced
+          scans, shared price entries, Points, and gift card requests from our database, and it cannot be undone. It does
+          not cancel an App Store subscription, so cancel that in your Apple account settings. Apple and RevenueCat may
+          keep purchase records as their policies and the law require.
         </p>
         <h2>Security</h2>
         <p>We use reasonable measures to protect information. No method of transmission or storage is completely secure.</p>
